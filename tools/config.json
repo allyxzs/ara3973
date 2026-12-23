@@ -1,0 +1,33 @@
+{
+ "n": 3973,
+ "name": "Freelance Ledger Diary",
+ "function": "financial diary of freelance cash flow with timeline, milestones and monthly retrospective",
+ "palette": "#c4b5fd",
+ "layout": "ledger",
+ "port": 39730,
+ "defaults": [
+  48.0,
+  3.0,
+  18000.0,
+  15000.0
+ ],
+ "result": [
+  3000.0,
+  1000.0,
+  16.67,
+  16.0
+ ],
+ "inputs": [
+  "Diary entries",
+  "Months covered",
+  "Total money in",
+  "Total money out"
+ ],
+ "outputs": [
+  "Net over the period",
+  "Average net per month",
+  "Kept share of money in (%)",
+  "Entries per month"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M14 28 L44 16 L76 28 L106 16 V92 L76 104 L44 92 L14 104Z\" fill=\"none\" stroke=\"#c4b5fd\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M44 16 V92 M76 28 V104\" stroke=\"#c4b5fd\" stroke-width=\"5\" opacity=\".7\"/></svg>"
+}
